@@ -9,12 +9,16 @@ import websockets
 from typing import Generator, Optional
 
 # --- Configuration ---------------------------------------------------------
-VAPI_API_KEY: str = os.getenv(
-    "VAPI_API_KEY", "eee2aa8e-c132-47ee-bc5c-1e6282e2c64d")
-ASSISTANT_ID: str = os.getenv(
-    "ASSISTANT_ID", "8d30324b-0812-4ca2-9957-983e16460ef0")
-PHONE_NUMBER_ID: str = os.getenv(
-    "PHONE_NUMBER_ID", "a6acd3c4-2ee6-4d92-bf9e-31991929a206")
+def _require_env(name: str) -> str:
+    value = os.getenv(name, "").strip()
+    if not value:
+        raise RuntimeError(f"Missing required environment variable: {name}")
+    return value
+
+
+VAPI_API_KEY: str = _require_env("VAPI_API_KEY")
+ASSISTANT_ID: str = _require_env("ASSISTANT_ID")
+PHONE_NUMBER_ID: str = _require_env("PHONE_NUMBER_ID")
 CSV_FILE: str = os.getenv("CSV_FILE", "outbound.csv")
 API_URL: str = "https://api.vapi.ai/call/phone"
 RATE_LIMIT_DELAY: float = float(

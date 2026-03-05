@@ -21,11 +21,11 @@ except Exception:
 
 # ── Configuration ──────────────────────────────────────────────────────────
 VAPI_API_KEY: str = os.getenv(
-    "VAPI_API_KEY", "eee2aa8e-c132-47ee-bc5c-1e6282e2c64d")
+    "VAPI_API_KEY", "")
 ASSISTANT_ID: str = os.getenv(
-    "ASSISTANT_ID", "753c59a4-6a84-4a1b-8700-6f3073571abb")
+    "ASSISTANT_ID", "")
 PHONE_NUMBER_ID: str = os.getenv(
-    "PHONE_NUMBER_ID", "a6acd3c4-2ee6-4d92-bf9e-31991929a206")
+    "PHONE_NUMBER_ID", "")
 CSV_FILE: str = os.getenv("CSV_FILE", "outbound.csv")
 API_URL: str = "https://api.vapi.ai/call/phone"
 RATE_LIMIT_DELAY: float = float(
