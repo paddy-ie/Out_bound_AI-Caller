@@ -1,0 +1,24 @@
+﻿{
+  "friendly": {
+    "description": "Easygoing, conversational follow-up.",
+    "provider": "11labs",
+    "voiceId": "replace-with-vapi-friendly-voice-id",
+    "speed": 0.92,
+    "stability": 0.6,
+    "similarityBoost": 0.78,
+    "style": 0.12,
+    "useSpeakerBoost": false,
+    "notes": "Use for warm check-ins and voicemail drops."
+  },
+  "confident": {
+    "description": "Assured and polished, still human-paced.",
+    "provider": "11labs",
+    "voiceId": "replace-with-vapi-confident-voice-id",
+    "speed": 1.0,
+    "stability": 0.65,
+    "similarityBoost": 0.75,
+    "style": 0.18,
+    "useSpeakerBoost": false,
+    "notes": "Great for decisive sales qualification."
+  }
+}

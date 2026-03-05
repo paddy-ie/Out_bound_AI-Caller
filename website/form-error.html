@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Submission Issue | Slua Digital</title>
+  <meta name="description" content="There was an issue submitting your request." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <main class="thank-you-page">
+    <section class="container thank-you-card reveal show">
+      <img src="images/logo-mark.svg" alt="Slua Digital" class="thank-logo" />
+      <p class="eyebrow">SUBMISSION ISSUE</p>
+      <h1>We could not submit your request right now.</h1>
+      <p class="lead" id="errorText">Please try again in a moment.</p>
+      <div class="cta-row">
+        <a href="index.html#contact" class="btn btn-primary">Try Again</a>
+        <a href="mailto:hello@sluadigital.ie?subject=Website%20lead%20request" class="btn btn-ghost">Email Us Instead</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var reason = params.get('reason') || '';
+      var el = document.getElementById('errorText');
+      if (!el) return;
+      if (reason === 'invalid') {
+        el.textContent = 'Some required fields were missing or invalid. Please complete all fields and submit again.';
+      } else if (reason === 'mail') {
+        el.textContent = 'Our email delivery is temporarily unavailable. Please email hello@sluadigital.ie and we will reply quickly.';
+      } else if (reason === 'method') {
+        el.textContent = 'Please submit the form from the website page.';
+      }
+    })();
+  </script>
+</body>
+</html>
+

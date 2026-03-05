@@ -1,0 +1,12 @@
+# Configure Asterisk ARI credentials for the dialer.
+# Copy to /etc/asterisk/ari.conf and keep the password in sync with .env.
+
+[general]
+enabled = yes
+pretty = yes
+allowed_origins = *
+
+[goldfish-ai]
+type = user
+read_only = no
+password = YOUR_ARISUPERSECRET

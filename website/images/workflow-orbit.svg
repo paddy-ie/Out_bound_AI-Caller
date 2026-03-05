@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 450) rotate(90) scale(430)">
+      <stop stop-color="#1A2E48"/>
+      <stop offset="1" stop-color="#0B1118"/>
+    </radialGradient>
+    <linearGradient id="line" x1="160" y1="220" x2="740" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BF3C9"/>
+      <stop offset="1" stop-color="#64C7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="34" fill="url(#bg)"/>
+  <rect x="120" y="140" width="660" height="620" rx="24" fill="#0F1B2B" stroke="#2F4F73"/>
+  <rect x="170" y="196" width="560" height="118" rx="16" fill="#14263C"/>
+  <rect x="170" y="338" width="560" height="118" rx="16" fill="#14263C"/>
+  <rect x="170" y="480" width="560" height="118" rx="16" fill="#14263C"/>
+  <path d="M206 554C278 506 332 576 404 534C468 496 540 590 612 540C650 514 684 518 706 524" stroke="url(#line)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="706" cy="524" r="8" fill="#8BF3C9"/>
+  <text x="194" y="262" fill="#E8F2FF" font-family="Manrope, sans-serif" font-size="30" font-weight="700">custom_script.py</text>
+  <text x="194" y="404" fill="#E8F2FF" font-family="Manrope, sans-serif" font-size="26" font-weight="600">input -> transform -> output</text>
+  <text x="194" y="546" fill="#E8F2FF" font-family="Manrope, sans-serif" font-size="26" font-weight="600">hours saved per week</text>
+</svg>

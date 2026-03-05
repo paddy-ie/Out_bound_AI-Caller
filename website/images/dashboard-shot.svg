@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" rx="30" fill="#0E1624"/>
+  <rect x="78" y="70" width="1044" height="620" rx="22" fill="#101B2A" stroke="#2D486A"/>
+  <rect x="120" y="116" width="480" height="246" rx="16" fill="#142538"/>
+  <rect x="624" y="116" width="454" height="74" rx="16" fill="#142538"/>
+  <rect x="624" y="204" width="454" height="74" rx="16" fill="#142538"/>
+  <rect x="624" y="292" width="454" height="74" rx="16" fill="#142538"/>
+  <rect x="120" y="390" width="958" height="256" rx="16" fill="#0F1D2F"/>
+  <rect x="156" y="438" width="222" height="168" rx="14" fill="#18324E"/>
+  <rect x="404" y="438" width="222" height="168" rx="14" fill="#18324E"/>
+  <rect x="652" y="438" width="222" height="168" rx="14" fill="#18324E"/>
+  <rect x="900" y="438" width="142" height="168" rx="14" fill="#18324E"/>
+  <text x="140" y="164" fill="#DCEAFF" font-family="Manrope, sans-serif" font-size="34" font-weight="700">Operations Dashboard</text>
+  <text x="140" y="218" fill="#8BF3C9" font-family="Space Grotesk, sans-serif" font-size="62" font-weight="700">42% Faster</text>
+</svg>

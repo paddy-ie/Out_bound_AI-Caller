@@ -1,0 +1,51 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.git_broken/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv2/
+venv/
+env/
+voicebox/app/backend/.venv/
+voicebox/app/backend/.venv312/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+credentials*.json
+register.json
+config/trunk.json
+*.pem
+*.key
+
+# Runtime artifacts
+*.log
+*.tmp
+*.bak
+outbound_progress.txt
+outbound_results.csv
+events/
+
+# Local data / exports
+*.xlsx
+vapi_calls_list.html
+vapi_delete.html
+voicebox/Voicebox_*.exe
+voicebox/app/node_modules/

@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#0B0D12"/>
+  <g stroke="#1A2639" stroke-width="1">
+    <path d="M0 60H600"/><path d="M0 120H600"/><path d="M0 180H600"/><path d="M0 240H600"/><path d="M0 300H600"/><path d="M0 360H600"/><path d="M0 420H600"/><path d="M0 480H600"/><path d="M0 540H600"/>
+    <path d="M60 0V600"/><path d="M120 0V600"/><path d="M180 0V600"/><path d="M240 0V600"/><path d="M300 0V600"/><path d="M360 0V600"/><path d="M420 0V600"/><path d="M480 0V600"/><path d="M540 0V600"/>
+  </g>
+</svg>

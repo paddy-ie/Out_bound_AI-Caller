@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="1100" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#122339"/>
+      <stop offset="1" stop-color="#0B111A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="260" y1="130" x2="900" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BF3C9"/>
+      <stop offset="1" stop-color="#64C7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="34" fill="url(#bg)"/>
+  <rect x="120" y="112" width="960" height="536" rx="28" fill="#0D1826" stroke="#2B4567"/>
+  <rect x="168" y="160" width="350" height="232" rx="18" fill="#13253A"/>
+  <rect x="546" y="160" width="486" height="112" rx="18" fill="#13253A"/>
+  <rect x="546" y="288" width="486" height="104" rx="18" fill="#13253A"/>
+  <rect x="168" y="408" width="864" height="192" rx="18" fill="#101E2F"/>
+  <path d="M192 560C260 488 324 552 388 496C458 436 520 558 592 494C648 444 746 548 818 502C878 464 926 510 1008 458" stroke="url(#line)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1008" cy="458" r="10" fill="#8BF3C9"/>
+  <text x="190" y="208" fill="#DCEAFF" font-family="Manrope, sans-serif" font-size="28" font-weight="700">Time Returned</text>
+  <text x="190" y="252" fill="#8BF3C9" font-family="Space Grotesk, sans-serif" font-size="62" font-weight="700">+14.2 hrs/week</text>
+</svg>

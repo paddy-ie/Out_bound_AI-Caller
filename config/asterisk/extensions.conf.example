@@ -1,0 +1,12 @@
+# Sample extensions file for routing Goldfish calls into the AI app.
+# Copy to /etc/asterisk/extensions.conf and tweak contexts as needed.
+
+[goldfish-inbound]
+exten => _X!,1,NoOp(Received inbound call)
+ same => n,Answer()
+ same => n,Stasis(goldfish_ai_app,inbound)
+ same => n,Hangup()
+
+[default]
+exten => _X!,1,NoOp(Default route placeholder)
+ same => n,Hangup()

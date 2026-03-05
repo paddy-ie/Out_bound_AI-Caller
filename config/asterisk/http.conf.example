@@ -1,0 +1,8 @@
+# Enable the ARI HTTP/WebSocket interface.
+# Copy to /etc/asterisk/http.conf and adjust bind addr/port if needed.
+
+[general]
+enabled = yes
+bindaddr = 0.0.0.0
+bindport = 8088
+tlsenable = no

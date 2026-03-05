@@ -1,0 +1,6 @@
+# Align RTP port range with the Python external media bridge.
+# Copy to /etc/asterisk/rtp.conf.
+
+[general]
+rtpstart=40000
+rtpend=40500

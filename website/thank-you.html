@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thank You | Slua Digital</title>
+  <meta name="description" content="Thanks for contacting Slua Digital. We'll be in touch shortly." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <main class="thank-you-page">
+    <section class="container thank-you-card reveal show">
+      <img src="images/logo-mark.svg" alt="Slua Digital" class="thank-logo" />
+      <p class="eyebrow">REQUEST RECEIVED</p>
+      <h1>Thanks, <span id="leadName">there</span>.</h1>
+      <p class="lead">Your time audit request is in. We will contact you shortly with next steps.</p>
+      <div class="cta-row">
+        <a href="index.html" class="btn btn-primary">Back to Home</a>
+        <a href="mailto:hello@sluadigital.ie" class="btn btn-ghost">Email Us</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'lead_form_success', source: 'website_thank_you' });
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var n = params.get('name');
+        if (n) {
+          var el = document.getElementById('leadName');
+          if (el) el.textContent = n;
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>
