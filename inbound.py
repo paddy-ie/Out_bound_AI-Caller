@@ -20,13 +20,13 @@ load_dotenv()
 # --- Configuration ---------------------------------------------------------
 class Settings:
     def __init__(self): 
-        self.VAPI_API_KEY = os.getenv("VAPI_API_KEY", "eee2aa8e-c132-47ee-bc5c-1e6282e2c64d")
-        self.ASSISTANT_ID = os.getenv("ASSISTANT_ID", "72a33839-cb62-49f5-ac8d-a1cf2a90d2d7")
+        self.VAPI_API_KEY = os.getenv("VAPI_API_KEY", "").strip()
+        self.ASSISTANT_ID = os.getenv("ASSISTANT_ID", "").strip()
         self.INBOUND_ASSISTANT_ID = os.getenv("INBOUND_ASSISTANT_ID") or self.ASSISTANT_ID
         self.ASSISTANT_SYSTEM_PROMPT = os.getenv("ASSISTANT_SYSTEM_PROMPT", "").strip()
         self.ASSISTANT_SYSTEM_PROMPT_FILE = os.getenv("ASSISTANT_SYSTEM_PROMPT_FILE", "").strip()
         phone_ids = os.getenv("PHONE_NUMBER_IDS",
-                             os.getenv("PHONE_NUMBER_ID", "a6acd3c4-2ee6-4d92-bf9e-31991929a206"))
+                             os.getenv("PHONE_NUMBER_ID", ""))
         self.PHONE_NUMBER_IDS = [pid.strip() for pid in phone_ids.split(',') if pid.strip()]
         self.CSV_FILE = os.getenv("CSV_FILE", "outbound.csv")
         # Progress/resume
@@ -54,6 +54,15 @@ class Settings:
             self.STATUS_POLL_TIMEOUT = 300.0
 
 settings = Settings()
+missing_env = []
+if not settings.VAPI_API_KEY:
+    missing_env.append("VAPI_API_KEY")
+if not settings.ASSISTANT_ID:
+    missing_env.append("ASSISTANT_ID")
+if not settings.PHONE_NUMBER_IDS:
+    missing_env.append("PHONE_NUMBER_ID or PHONE_NUMBER_IDS")
+if missing_env:
+    raise RuntimeError(f"Missing required environment variables: {', '.join(missing_env)}")
 
 API_URL = "https://api.vapi.ai/call/phone"
 CALL_STATUS_URL = "https://api.vapi.ai/call"
